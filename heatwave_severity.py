@@ -1,4 +1,4 @@
-NORMAL_MAX_C = 40.0
+NORMAL_MAX_C = 39.0
 ALERT_MAX_C = 45.0
 
 def classify_severity(region, temperature):
